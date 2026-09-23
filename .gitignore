@@ -1,0 +1,15 @@
+# Backend PHP
+backend/.env
+backend/vendor/
+
+# Frontend Node/Vue
+node_modules/
+dist/
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
