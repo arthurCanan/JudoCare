@@ -1,6 +1,6 @@
 # JudoCare
 
-O **JudoCare** é um sistema que integra **famílias de crianças atípicas**, **academias de judô** e **psicólogos**, com foco em inclusão, desenvolvimento infantil e acompanhamento profissional.
+Um sistema que integra **famílias de crianças atípicas**, **academias de judô** e **psicólogos**, com foco em inclusão, desenvolvimento infantil e acompanhamento profissional.
 
 ---
 
@@ -92,4 +92,4 @@ A comunicação entre frontend e backend ocorre via JSON.
 
 ## Considerações Finais
 
-O JudoCare foi concebido com foco social e educacional, priorizando uma modelagem clara, coerente com a realidade do domínio e preparada para evolução futura.
+O JudoCare é um protótipo/mvp concebido como proposta de TCC com foco social e educacional
